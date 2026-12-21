@@ -1,5 +1,7 @@
 # Professional Portfolio — Vitor Casagrande
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 This is the professional portfolio of Vitor Casagrande, a Veterinary Medicine student focused on public health, sanitary inspection, and animal welfare. The project was built using modern web technologies to ensure high performance, technical authority, and international accessibility.
 
 ## Multilingual Support (US 2026 Standards)
